@@ -1,0 +1,23 @@
+{
+  "run": "b50",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 41,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796420303.8,
+  "last_seq": {
+    "load-b50-00": 300,
+    "load-b50-01": 300,
+    "load-b50-02": 300,
+    "load-b50-03": 300,
+    "load-b50-04": 300,
+    "load-b50-05": 300,
+    "load-b50-06": 300,
+    "load-b50-07": 300,
+    "load-b50-08": 300,
+    "load-b50-09": 300
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "run": "s8004",
+  "sent": 6000,
+  "elapsed_s": 59.99,
+  "rate_demande": 100.0,
+  "rate_effectif": 100.0,
+  "envois_en_retard": 34,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422770.8,
+  "last_seq": {
+    "load-s8004-00": 600,
+    "load-s8004-01": 600,
+    "load-s8004-02": 600,
+    "load-s8004-03": 600,
+    "load-s8004-04": 600,
+    "load-s8004-05": 600,
+    "load-s8004-06": 600,
+    "load-s8004-07": 600,
+    "load-s8004-08": 600,
+    "load-s8004-09": 600
+  }
+}

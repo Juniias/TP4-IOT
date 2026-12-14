@@ -1,0 +1,23 @@
+{
+  "run": "hd1",
+  "sent": 6000,
+  "elapsed_s": 119.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 56,
+  "qos": 1,
+  "devices": 10,
+  "start_epoch": 1796458526.8,
+  "last_seq": {
+    "load-hd1-00": 600,
+    "load-hd1-01": 600,
+    "load-hd1-02": 600,
+    "load-hd1-03": 600,
+    "load-hd1-04": 600,
+    "load-hd1-05": 600,
+    "load-hd1-06": 600,
+    "load-hd1-07": 600,
+    "load-hd1-08": 600,
+    "load-hd1-09": 600
+  }
+}

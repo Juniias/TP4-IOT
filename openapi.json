@@ -1,0 +1,353 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "API IoT UFHB",
+    "description": "API v1 de la plateforme IoT (TP3 + persistance TP4). Accès uniquement via la Gateway NGINX (port 8080).",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/v1/devices": {
+      "get": {
+        "summary": "Capteurs connus et statut",
+        "operationId": "devices_api_v1_devices_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/telemetry": {
+      "get": {
+        "summary": "Dernière mesure de chaque capteur (mémoire)",
+        "operationId": "telemetry_api_v1_telemetry_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/telemetry/{device_id}": {
+      "get": {
+        "summary": "Dernière mesure d'un capteur (mémoire)",
+        "operationId": "telemetry_one_api_v1_telemetry__device_id__get",
+        "parameters": [
+          {
+            "name": "device_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Device Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "404": {
+            "description": "Capteur inconnu"
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/raw": {
+      "get": {
+        "summary": "Historique brut d'un capteur (plus récent d'abord)",
+        "operationId": "raw_api_v1_raw_get",
+        "parameters": [
+          {
+            "name": "device_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Identifiant du capteur",
+              "examples": [
+                "esp32-g01-01"
+              ],
+              "title": "Device Id"
+            },
+            "description": "Identifiant du capteur"
+          },
+          {
+            "name": "start",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "description": "Fenêtre relative : -<n><s|m|h|d>",
+              "examples": [
+                "-10m"
+              ],
+              "default": "-15m",
+              "title": "Start"
+            },
+            "description": "Fenêtre relative : -<n><s|m|h|d>"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 1000,
+              "minimum": 1,
+              "description": "Nombre max de points (1-1000)",
+              "default": 100,
+              "title": "Limit"
+            },
+            "description": "Nombre max de points (1-1000)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "400": {
+            "description": "Paramètre invalide",
+            "content": {
+              "application/json": {
+                "example": {
+                  "error": "invalid_parameter"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Base time series indisponible",
+            "content": {
+              "application/json": {
+                "example": {
+                  "error": "storage_unavailable"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/aggregated": {
+      "get": {
+        "summary": "Moyennes par minute (bucket iot_agg, 90 j)",
+        "operationId": "aggregated_api_v1_aggregated_get",
+        "parameters": [
+          {
+            "name": "device_id",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "description": "Identifiant du capteur",
+              "examples": [
+                "esp32-g01-01"
+              ],
+              "title": "Device Id"
+            },
+            "description": "Identifiant du capteur"
+          },
+          {
+            "name": "start",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "description": "Fenêtre relative : -<n><s|m|h|d>",
+              "examples": [
+                "-1h"
+              ],
+              "default": "-24h",
+              "title": "Start"
+            },
+            "description": "Fenêtre relative : -<n><s|m|h|d>"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 10000,
+              "minimum": 1,
+              "description": "Nombre max de points (1-10000)",
+              "default": 1440,
+              "title": "Limit"
+            },
+            "description": "Nombre max de points (1-10000)"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "400": {
+            "description": "Paramètre invalide",
+            "content": {
+              "application/json": {
+                "example": {
+                  "error": "invalid_parameter"
+                }
+              }
+            }
+          },
+          "503": {
+            "description": "Base time series indisponible",
+            "content": {
+              "application/json": {
+                "example": {
+                  "error": "storage_unavailable"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/metrics": {
+      "get": {
+        "summary": "Compteurs du service",
+        "operationId": "get_metrics_api_v1_metrics_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v1/health": {
+      "get": {
+        "summary": "Santé du service (ok | degraded)",
+        "operationId": "health_api_v1_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

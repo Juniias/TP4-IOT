@@ -1,0 +1,7 @@
+Scenario d1 : panne de influxdb pendant 30 s, QoS 0 
+ 7:56:33 STOP influxdb 
+--- pendant la panne ( 7:56:47) --- 
+{"error":"storage_unavailable"} http=503 t=3.865554
+ http=200 t=0.008357
+{"status":"degraded","mqtt_connected":true,"influx_ok":false} http=200 t=3.867475
+ 7:57:13 START influxdb 

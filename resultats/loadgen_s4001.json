@@ -1,0 +1,23 @@
+{
+  "run": "s4001",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 1,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422567.2,
+  "last_seq": {
+    "load-s4001-00": 300,
+    "load-s4001-01": 300,
+    "load-s4001-02": 300,
+    "load-s4001-03": 300,
+    "load-s4001-04": 300,
+    "load-s4001-05": 300,
+    "load-s4001-06": 300,
+    "load-s4001-07": 300,
+    "load-s4001-08": 300,
+    "load-s4001-09": 300
+  }
+}

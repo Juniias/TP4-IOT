@@ -1,0 +1,23 @@
+{
+  "run": "s100a",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 14,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796421025.8,
+  "last_seq": {
+    "load-s100a-00": 300,
+    "load-s100a-01": 300,
+    "load-s100a-02": 300,
+    "load-s100a-03": 300,
+    "load-s100a-04": 300,
+    "load-s100a-05": 300,
+    "load-s100a-06": 300,
+    "load-s100a-07": 300,
+    "load-s100a-08": 300,
+    "load-s100a-09": 300
+  }
+}

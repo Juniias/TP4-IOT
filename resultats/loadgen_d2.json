@@ -1,0 +1,23 @@
+{
+  "run": "d2",
+  "sent": 6000,
+  "elapsed_s": 119.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 25,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796457681.3,
+  "last_seq": {
+    "load-d2-00": 600,
+    "load-d2-01": 600,
+    "load-d2-02": 600,
+    "load-d2-03": 600,
+    "load-d2-04": 600,
+    "load-d2-05": 600,
+    "load-d2-06": 600,
+    "load-d2-07": 600,
+    "load-d2-08": 600,
+    "load-d2-09": 600
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "run": "b50v11",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 6,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796458168.8,
+  "last_seq": {
+    "load-b50v11-00": 300,
+    "load-b50v11-01": 300,
+    "load-b50v11-02": 300,
+    "load-b50v11-03": 300,
+    "load-b50v11-04": 300,
+    "load-b50v11-05": 300,
+    "load-b50v11-06": 300,
+    "load-b50v11-07": 300,
+    "load-b50v11-08": 300,
+    "load-b50v11-09": 300
+  }
+}

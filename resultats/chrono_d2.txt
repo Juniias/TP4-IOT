@@ -1,0 +1,7 @@
+Scenario d2 : panne de iot-service pendant 20 s, QoS 0 
+ 8:01:50 STOP iot-service 
+--- pendant la panne ( 8:02:06) --- 
+{"error":"service_unavailable"} http=503 t=2.005958
+ http=503 t=2.004105
+{"error":"service_unavailable"} http=503 t=2.003772
+ 8:02:22 START iot-service 

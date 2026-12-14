@@ -1,0 +1,23 @@
+{
+  "run": "s2004",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 2,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422361.0,
+  "last_seq": {
+    "load-s2004-00": 300,
+    "load-s2004-01": 300,
+    "load-s2004-02": 300,
+    "load-s2004-03": 300,
+    "load-s2004-04": 300,
+    "load-s2004-05": 300,
+    "load-s2004-06": 300,
+    "load-s2004-07": 300,
+    "load-s2004-08": 300,
+    "load-s2004-09": 300
+  }
+}

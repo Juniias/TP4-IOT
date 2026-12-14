@@ -1,0 +1,23 @@
+{
+  "run": "s8007",
+  "sent": 6000,
+  "elapsed_s": 59.99,
+  "rate_demande": 100.0,
+  "rate_effectif": 100.0,
+  "envois_en_retard": 36,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422770.9,
+  "last_seq": {
+    "load-s8007-00": 600,
+    "load-s8007-01": 600,
+    "load-s8007-02": 600,
+    "load-s8007-03": 600,
+    "load-s8007-04": 600,
+    "load-s8007-05": 600,
+    "load-s8007-06": 600,
+    "load-s8007-07": 600,
+    "load-s8007-08": 600,
+    "load-s8007-09": 600
+  }
+}

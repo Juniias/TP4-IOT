@@ -1,0 +1,70 @@
+services:
+  mosquitto:
+    image: eclipse-mosquitto:2
+    ports:
+      - "1883:1883"
+    volumes:
+      - ./mosquitto/config:/mosquitto/config
+      - ./mosquitto/data:/mosquitto/data
+    restart: unless-stopped
+
+  influxdb:
+    image: influxdb:2.7
+    ports:
+      - "127.0.0.1:8086:8086"          # UI joignable depuis le poste seulement
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: admin
+      DOCKER_INFLUXDB_INIT_PASSWORD: ${INFLUX_ADMIN_PASS}
+      DOCKER_INFLUXDB_INIT_ORG: ufhb
+      DOCKER_INFLUXDB_INIT_BUCKET: iot_raw
+      DOCKER_INFLUXDB_INIT_RETENTION: 7d
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: ${INFLUX_ADMIN_TOKEN}
+    volumes:
+      - influx-data:/var/lib/influxdb2
+      - influx-config:/etc/influxdb2
+      - ./influxdb/tasks:/tasks:ro
+    healthcheck:                         # Partie 7.d
+      test: ["CMD", "influx", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    restart: unless-stopped
+
+  iot-service:
+    build: ./iot-service
+    environment:
+      APP_MODULE: ${APP_MODULE:-app_v2}   # app_v1 (avant) ou app_v2 (après durcissement)
+      MQTT_HOST: mosquitto
+      MQTT_PORT: "1883"
+      MQTT_USER: iot-service
+      MQTT_PASS: ${IOT_SERVICE_MQTT_PASS}
+      TOPIC_ROOT: ufhb/m2ia/g01
+      INFLUX_URL: http://influxdb:8086
+      INFLUX_ORG: ufhb
+      INFLUX_TOKEN: ${INFLUX_SERVICE_TOKEN}   # jeton restreint (Partie 1)
+      INFLUX_BUCKET_RAW: iot_raw
+      INFLUX_BUCKET_AGG: iot_agg
+      BUFFER_MAX: "20000"
+      WRITE_MAX_RETRIES: "12"
+    expose:
+      - "8000"
+    depends_on:
+      mosquitto:
+        condition: service_started
+      influxdb:
+        condition: service_healthy
+    restart: unless-stopped
+
+  gateway:
+    image: nginx:1.27-alpine
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - iot-service
+
+volumes:
+  influx-data:
+  influx-config:

@@ -1,0 +1,23 @@
+{
+  "run": "s8001",
+  "sent": 6000,
+  "elapsed_s": 59.99,
+  "rate_demande": 100.0,
+  "rate_effectif": 100.0,
+  "envois_en_retard": 35,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422770.8,
+  "last_seq": {
+    "load-s8001-00": 600,
+    "load-s8001-01": 600,
+    "load-s8001-02": 600,
+    "load-s8001-03": 600,
+    "load-s8001-04": 600,
+    "load-s8001-05": 600,
+    "load-s8001-06": 600,
+    "load-s8001-07": 600,
+    "load-s8001-08": 600,
+    "load-s8001-09": 600
+  }
+}

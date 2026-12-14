@@ -1,0 +1,23 @@
+{
+  "run": "s100c",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 3,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796421339.1,
+  "last_seq": {
+    "load-s100c-00": 300,
+    "load-s100c-01": 300,
+    "load-s100c-02": 300,
+    "load-s100c-03": 300,
+    "load-s100c-04": 300,
+    "load-s100c-05": 300,
+    "load-s100c-06": 300,
+    "load-s100c-07": 300,
+    "load-s100c-08": 300,
+    "load-s100c-09": 300
+  }
+}

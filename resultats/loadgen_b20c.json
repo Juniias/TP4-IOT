@@ -1,0 +1,23 @@
+{
+  "run": "b20c",
+  "sent": 1200,
+  "elapsed_s": 59.95,
+  "rate_demande": 20.0,
+  "rate_effectif": 20.0,
+  "envois_en_retard": 1,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796419635.1,
+  "last_seq": {
+    "load-b20c-00": 120,
+    "load-b20c-01": 120,
+    "load-b20c-02": 120,
+    "load-b20c-03": 120,
+    "load-b20c-04": 120,
+    "load-b20c-05": 120,
+    "load-b20c-06": 120,
+    "load-b20c-07": 120,
+    "load-b20c-08": 120,
+    "load-b20c-09": 120
+  }
+}

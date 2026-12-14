@@ -1,0 +1,44 @@
+
+          /\      |‾‾| /‾‾/   /‾‾/   
+     /\  /  \     |  |/  /   /  /    
+    /  \/    \    |     (   /   ‾‾\  
+   /          \   |  |\  \ |  (‾)  | 
+  / __________ \  |__| \__\ \_____/ .io
+
+     execution: local
+        script: -
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10 max VUs, 3m30s max duration (incl. graceful stop):
+              * api: 300 iterations shared among 10 VUs (maxDuration: 3m0s, gracefulStop: 30s)
+
+
+running (0m01.0s), 10/10 VUs, 43 complete and 0 interrupted iterations
+api    [  14% ] 10 VUs  0m01.0s/3m0s  043/300 shared iters
+
+running (0m02.0s), 10/10 VUs, 179 complete and 0 interrupted iterations
+api    [  60% ] 10 VUs  0m02.0s/3m0s  179/300 shared iters
+
+     ✓ status 200
+
+     checks.........................: 100.00% ✓ 300        ✗ 0   
+     data_received..................: 436 kB  154 kB/s
+     data_sent......................: 43 kB   15 kB/s
+     http_req_blocked...............: avg=462.5µs  min=2.6µs   med=5.3µs    p(95)=9.76µs   p(99)=14.2ms   max=14.87ms 
+     http_req_connecting............: avg=410.88µs min=0s      med=0s       p(95)=0s       p(99)=12.84ms  max=13.17ms 
+     http_req_duration..............: avg=92.65ms  min=40.33ms med=67.45ms  p(95)=207.78ms p(99)=638.94ms max=641.52ms
+       { expected_response:true }...: avg=92.65ms  min=40.33ms med=67.45ms  p(95)=207.78ms p(99)=638.94ms max=641.52ms
+     http_req_failed................: 0.00%   ✓ 0          ✗ 300 
+     http_req_receiving.............: avg=231.76µs min=34.1µs  med=140.45µs p(95)=761.37µs p(99)=2.07ms   max=2.32ms  
+     http_req_sending...............: avg=56.15µs  min=12.5µs  med=23.25µs  p(95)=101.71µs p(99)=371.19µs max=3.24ms  
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s       p(95)=0s       p(99)=0s       max=0s      
+     http_req_waiting...............: avg=92.36ms  min=39.98ms med=67.19ms  p(95)=207.36ms p(99)=638.49ms max=640.95ms
+     http_reqs......................: 300     106.060109/s
+     iteration_duration.............: avg=93.48ms  min=41.07ms med=67.64ms  p(95)=225.36ms p(99)=639.27ms max=641.76ms
+     iterations.....................: 300     106.060109/s
+     vus............................: 10      min=10       max=10
+     vus_max........................: 10      min=10       max=10
+
+
+running (0m02.8s), 00/10 VUs, 300 complete and 0 interrupted iterations
+api  ✓ [ 100% ] 10 VUs  0m02.8s/3m0s  300/300 shared iters

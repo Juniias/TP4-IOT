@@ -1,0 +1,23 @@
+{
+  "run": "api1000m1",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 2,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796423273.9,
+  "last_seq": {
+    "load-api1000m1-00": 300,
+    "load-api1000m1-01": 300,
+    "load-api1000m1-02": 300,
+    "load-api1000m1-03": 300,
+    "load-api1000m1-04": 300,
+    "load-api1000m1-05": 300,
+    "load-api1000m1-06": 300,
+    "load-api1000m1-07": 300,
+    "load-api1000m1-08": 300,
+    "load-api1000m1-09": 300
+  }
+}

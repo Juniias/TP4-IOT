@@ -1,0 +1,23 @@
+{
+  "run": "b10v2",
+  "sent": 600,
+  "elapsed_s": 59.9,
+  "rate_demande": 10.0,
+  "rate_effectif": 10.0,
+  "envois_en_retard": 2,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796351735.8,
+  "last_seq": {
+    "load-b10v2-00": 60,
+    "load-b10v2-01": 60,
+    "load-b10v2-02": 60,
+    "load-b10v2-03": 60,
+    "load-b10v2-04": 60,
+    "load-b10v2-05": 60,
+    "load-b10v2-06": 60,
+    "load-b10v2-07": 60,
+    "load-b10v2-08": 60,
+    "load-b10v2-09": 60
+  }
+}

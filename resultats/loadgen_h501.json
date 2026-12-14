@@ -1,0 +1,23 @@
+{
+  "run": "h501",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 5,
+  "qos": 1,
+  "devices": 10,
+  "start_epoch": 1796458387.8,
+  "last_seq": {
+    "load-h501-00": 300,
+    "load-h501-01": 300,
+    "load-h501-02": 300,
+    "load-h501-03": 300,
+    "load-h501-04": 300,
+    "load-h501-05": 300,
+    "load-h501-06": 300,
+    "load-h501-07": 300,
+    "load-h501-08": 300,
+    "load-h501-09": 300
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "run": "s8002",
+  "sent": 6000,
+  "elapsed_s": 59.99,
+  "rate_demande": 100.0,
+  "rate_effectif": 100.0,
+  "envois_en_retard": 32,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422770.8,
+  "last_seq": {
+    "load-s8002-00": 600,
+    "load-s8002-01": 600,
+    "load-s8002-02": 600,
+    "load-s8002-03": 600,
+    "load-s8002-04": 600,
+    "load-s8002-05": 600,
+    "load-s8002-06": 600,
+    "load-s8002-07": 600,
+    "load-s8002-08": 600,
+    "load-s8002-09": 600
+  }
+}

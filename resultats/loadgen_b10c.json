@@ -1,0 +1,23 @@
+{
+  "run": "b10c",
+  "sent": 60,
+  "elapsed_s": 5.9,
+  "rate_demande": 10.0,
+  "rate_effectif": 10.2,
+  "envois_en_retard": 1,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796392716.3,
+  "last_seq": {
+    "load-b10c-00": 6,
+    "load-b10c-01": 6,
+    "load-b10c-02": 6,
+    "load-b10c-03": 6,
+    "load-b10c-04": 6,
+    "load-b10c-05": 6,
+    "load-b10c-06": 6,
+    "load-b10c-07": 6,
+    "load-b10c-08": 6,
+    "load-b10c-09": 6
+  }
+}

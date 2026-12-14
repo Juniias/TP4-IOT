@@ -1,0 +1,50 @@
+
+          /\      |‾‾| /‾‾/   /‾‾/   
+     /\  /  \     |  |/  /   /  /    
+    /  \/    \    |     (   /   ‾‾\  
+   /          \   |  |\  \ |  (‾)  | 
+  / __________ \  |__| \__\ \_____/ .io
+
+     execution: local
+        script: -
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10 max VUs, 3m30s max duration (incl. graceful stop):
+              * api: 1000 iterations shared among 10 VUs (maxDuration: 3m0s, gracefulStop: 30s)
+
+
+running (0m01.0s), 10/10 VUs, 201 complete and 0 interrupted iterations
+api    [  20% ] 10 VUs  0m01.0s/3m0s  0201/1000 shared iters
+
+running (0m02.0s), 10/10 VUs, 423 complete and 0 interrupted iterations
+api    [  42% ] 10 VUs  0m02.0s/3m0s  0423/1000 shared iters
+
+running (0m03.0s), 10/10 VUs, 703 complete and 0 interrupted iterations
+api    [  70% ] 10 VUs  0m03.0s/3m0s  0703/1000 shared iters
+
+running (0m04.0s), 10/10 VUs, 980 complete and 0 interrupted iterations
+api    [  98% ] 10 VUs  0m04.0s/3m0s  0980/1000 shared iters
+
+     ✓ status 200
+
+     checks.........................: 100.00% ✓ 1000       ✗ 0   
+     data_received..................: 218 kB  54 kB/s
+     data_sent......................: 144 kB  36 kB/s
+     http_req_blocked...............: avg=107.81µs min=1.7µs   med=3.8µs   p(95)=6.3µs    p(99)=1.1ms    max=17.31ms 
+     http_req_connecting............: avg=88.62µs  min=0s      med=0s      p(95)=0s       p(99)=42.04µs  max=15.73ms 
+     http_req_duration..............: avg=40.08ms  min=18.42ms med=36.59ms p(95)=56.86ms  p(99)=127.38ms max=212ms   
+       { expected_response:true }...: avg=40.08ms  min=18.42ms med=36.59ms p(95)=56.86ms  p(99)=127.38ms max=212ms   
+     http_req_failed................: 0.00%   ✓ 0          ✗ 1000
+     http_req_receiving.............: avg=117µs    min=25.1µs  med=101.4µs p(95)=188.54µs p(99)=591.98µs max=2.49ms  
+     http_req_sending...............: avg=28.19µs  min=8µs     med=17.1µs  p(95)=65.73µs  p(99)=121.21µs max=1.31ms  
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s      p(95)=0s       p(99)=0s       max=0s      
+     http_req_waiting...............: avg=39.93ms  min=18.22ms med=36.46ms p(95)=56.72ms  p(99)=127.32ms max=211.86ms
+     http_reqs......................: 1000    246.474199/s
+     iteration_duration.............: avg=40.42ms  min=18.71ms med=36.8ms  p(95)=57.04ms  p(99)=127.62ms max=223.86ms
+     iterations.....................: 1000    246.474199/s
+     vus............................: 10      min=10       max=10
+     vus_max........................: 10      min=10       max=10
+
+
+running (0m04.1s), 00/10 VUs, 1000 complete and 0 interrupted iterations
+api  ✓ [ 100% ] 10 VUs  0m04.1s/3m0s  1000/1000 shared iters

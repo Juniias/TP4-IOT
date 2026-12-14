@@ -1,0 +1,41 @@
+
+          /\      |‾‾| /‾‾/   /‾‾/   
+     /\  /  \     |  |/  /   /  /    
+    /  \/    \    |     (   /   ‾‾\  
+   /          \   |  |\  \ |  (‾)  | 
+  / __________ \  |__| \__\ \_____/ .io
+
+     execution: local
+        script: -
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 10 max VUs, 3m30s max duration (incl. graceful stop):
+              * api: 300 iterations shared among 10 VUs (maxDuration: 3m0s, gracefulStop: 30s)
+
+
+running (0m01.0s), 10/10 VUs, 110 complete and 0 interrupted iterations
+api    [  37% ] 10 VUs  0m01.0s/3m0s  110/300 shared iters
+
+     ✓ status 200
+
+     checks.........................: 100.00% ✓ 300        ✗ 0   
+     data_received..................: 65 kB   35 kB/s
+     data_sent......................: 43 kB   23 kB/s
+     http_req_blocked...............: avg=582.97µs min=1.9µs   med=4.4µs   p(95)=9.37µs   p(99)=17.75ms  max=18.02ms 
+     http_req_connecting............: avg=545.72µs min=0s      med=0s      p(95)=0s       p(99)=16.68ms  max=17.14ms 
+     http_req_duration..............: avg=61ms     min=23.39ms med=42.66ms p(95)=66.74ms  p(99)=573.06ms max=574.62ms
+       { expected_response:true }...: avg=61ms     min=23.39ms med=42.66ms p(95)=66.74ms  p(99)=573.06ms max=574.62ms
+     http_req_failed................: 0.00%   ✓ 0          ✗ 300 
+     http_req_receiving.............: avg=133.82µs min=33.3µs  med=113.1µs p(95)=232.72µs p(99)=806.27µs max=1.34ms  
+     http_req_sending...............: avg=32.85µs  min=9.5µs   med=19.79µs p(95)=69.8µs   p(99)=302.82µs max=819.2µs 
+     http_req_tls_handshaking.......: avg=0s       min=0s      med=0s      p(95)=0s       p(99)=0s       max=0s      
+     http_req_waiting...............: avg=60.83ms  min=23.24ms med=42.57ms p(95)=66.66ms  p(99)=572.41ms max=574.45ms
+     http_reqs......................: 300     160.687146/s
+     iteration_duration.............: avg=61.85ms  min=23.59ms med=42.81ms p(95)=66.92ms  p(99)=590.73ms max=593.54ms
+     iterations.....................: 300     160.687146/s
+     vus............................: 10      min=10       max=10
+     vus_max........................: 10      min=10       max=10
+
+
+running (0m01.9s), 00/10 VUs, 300 complete and 0 interrupted iterations
+api  ✓ [ 100% ] 10 VUs  0m01.9s/3m0s  300/300 shared iters

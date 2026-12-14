@@ -1,0 +1,23 @@
+{
+  "run": "s2002",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 3,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422361.0,
+  "last_seq": {
+    "load-s2002-00": 300,
+    "load-s2002-01": 300,
+    "load-s2002-02": 300,
+    "load-s2002-03": 300,
+    "load-s2002-04": 300,
+    "load-s2002-05": 300,
+    "load-s2002-06": 300,
+    "load-s2002-07": 300,
+    "load-s2002-08": 300,
+    "load-s2002-09": 300
+  }
+}

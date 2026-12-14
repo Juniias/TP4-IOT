@@ -1,0 +1,23 @@
+{
+  "run": "s8006",
+  "sent": 6000,
+  "elapsed_s": 59.99,
+  "rate_demande": 100.0,
+  "rate_effectif": 100.0,
+  "envois_en_retard": 35,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796422770.9,
+  "last_seq": {
+    "load-s8006-00": 600,
+    "load-s8006-01": 600,
+    "load-s8006-02": 600,
+    "load-s8006-03": 600,
+    "load-s8006-04": 600,
+    "load-s8006-05": 600,
+    "load-s8006-06": 600,
+    "load-s8006-07": 600,
+    "load-s8006-08": 600,
+    "load-s8006-09": 600
+  }
+}

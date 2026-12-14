@@ -1,0 +1,23 @@
+{
+  "run": "b10d",
+  "sent": 600,
+  "elapsed_s": 59.9,
+  "rate_demande": 10.0,
+  "rate_effectif": 10.0,
+  "envois_en_retard": 1,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796418767.2,
+  "last_seq": {
+    "load-b10d-00": 60,
+    "load-b10d-01": 60,
+    "load-b10d-02": 60,
+    "load-b10d-03": 60,
+    "load-b10d-04": 60,
+    "load-b10d-05": 60,
+    "load-b10d-06": 60,
+    "load-b10d-07": 60,
+    "load-b10d-08": 60,
+    "load-b10d-09": 60
+  }
+}

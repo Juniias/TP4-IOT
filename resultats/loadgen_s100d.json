@@ -1,0 +1,23 @@
+{
+  "run": "s100d",
+  "sent": 3000,
+  "elapsed_s": 59.98,
+  "rate_demande": 50.0,
+  "rate_effectif": 50.0,
+  "envois_en_retard": 3,
+  "qos": 0,
+  "devices": 10,
+  "start_epoch": 1796421431.4,
+  "last_seq": {
+    "load-s100d-00": 300,
+    "load-s100d-01": 300,
+    "load-s100d-02": 300,
+    "load-s100d-03": 300,
+    "load-s100d-04": 300,
+    "load-s100d-05": 300,
+    "load-s100d-06": 300,
+    "load-s100d-07": 300,
+    "load-s100d-08": 300,
+    "load-s100d-09": 300
+  }
+}

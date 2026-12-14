@@ -1,0 +1,6 @@
+CONTAINER ID   NAME                                 CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
+f4d9ce7eb4b0   tp4-gateway-1                        0.00%     7.855MiB / 3.733GiB   0.21%     9.86MB / 11.7MB   0B / 4.1kB        9
+8caed1b01927   tp4-iot-service-1                    11.40%    50.99MiB / 3.733GiB   1.33%     1.4MB / 2.59MB    0B / 0B           18
+b0304460ac91   tp4-mosquitto-1                      2.53%     2.977MiB / 3.733GiB   0.08%     32.6MB / 32.4MB   246kB / 0B        1
+8b0ad353c796   tp4-influxdb-1                       22.88%    131.1MiB / 3.733GiB   3.43%     26.6MB / 9.91MB   3.19MB / 6.08MB   21
+64fb982295b3   tp_devops_churn_kit_etudiant-api-1   0.31%     163.1MiB / 3.733GiB   4.27%     1.7kB / 126B      322MB / 0B        20
